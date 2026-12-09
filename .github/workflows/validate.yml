@@ -8,7 +8,7 @@ name: validate-bundle
 
 on:
   push:
-    branches: [master]
+    branches: [master, v19]
   pull_request:
 
 permissions:
